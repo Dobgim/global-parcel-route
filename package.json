@@ -1,0 +1,27 @@
+{
+  "name": "global-parcel-route",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Official website for Global Parcel Route - worldwide parcel and freight delivery.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.30.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.14",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.7.0",
+    "tailwindcss": "4.1.14",
+    "typescript": "5.6.3",
+    "vite": "5.4.20"
+  }
+}

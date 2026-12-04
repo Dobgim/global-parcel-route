@@ -1,0 +1,54 @@
+import { Link } from "react-router-dom";
+import Logo from "./Logo";
+import { company } from "../data/company";
+
+export default function Footer() {
+  const year = new Date().getFullYear();
+  return (
+    <footer className="bg-navy-900 text-slate-300">
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="sm:col-span-2 lg:col-span-1">
+          <Logo variant="light" />
+          <p className="mt-4 max-w-xs text-sm text-slate-400">{company.tagline}</p>
+        </div>
+
+        <div>
+          <h4 className="text-sm font-semibold uppercase tracking-wide text-white">Company</h4>
+          <ul className="mt-4 space-y-2 text-sm">
+            <li><a href="/#home" className="hover:text-brand-500">Home</a></li>
+            <li><a href="/#services" className="hover:text-brand-500">Services</a></li>
+            <li><a href="/#why" className="hover:text-brand-500">Why Us</a></li>
+            <li><a href="/#coverage" className="hover:text-brand-500">Coverage</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 className="text-sm font-semibold uppercase tracking-wide text-white">Support</h4>
+          <ul className="mt-4 space-y-2 text-sm">
+            <li><Link to="/track" className="hover:text-brand-500">Track a Parcel</Link></li>
+            <li><a href="/#contact" className="hover:text-brand-500">Contact</a></li>
+            <li><a href={`mailto:${company.email}`} className="hover:text-brand-500">{company.email}</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 className="text-sm font-semibold uppercase tracking-wide text-white">Reach us</h4>
+          <ul className="mt-4 space-y-2 text-sm text-slate-400">
+            <li>{company.phone}</li>
+            {company.addressLines.map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+            <li>{company.hours}</li>
+          </ul>
+        </div>
+      </div>
+
+      <div className="border-t border-white/10">
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-4 py-5 text-xs text-slate-400 sm:flex-row">
+          <p>© {year} {company.name}. All rights reserved.</p>
+          <p>Worldwide parcel &amp; freight delivery.</p>
+        </div>
+      </div>
+    </footer>
+  );
+}
