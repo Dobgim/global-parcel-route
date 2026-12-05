@@ -15,10 +15,10 @@ export default function Footer() {
         <div>
           <h4 className="text-sm font-semibold uppercase tracking-wide text-white">Company</h4>
           <ul className="mt-4 space-y-2 text-sm">
-            <li><a href="/#home" className="hover:text-brand-500">Home</a></li>
-            <li><a href="/#services" className="hover:text-brand-500">Services</a></li>
-            <li><a href="/#why" className="hover:text-brand-500">Why Us</a></li>
-            <li><a href="/#coverage" className="hover:text-brand-500">Coverage</a></li>
+            <li><Link to="/" className="hover:text-brand-500">Home</Link></li>
+            <li><Link to="/services" className="hover:text-brand-500">Services</Link></li>
+            <li><Link to="/about" className="hover:text-brand-500">About</Link></li>
+            <li><Link to="/news" className="hover:text-brand-500">News</Link></li>
           </ul>
         </div>
 
@@ -26,7 +26,7 @@ export default function Footer() {
           <h4 className="text-sm font-semibold uppercase tracking-wide text-white">Support</h4>
           <ul className="mt-4 space-y-2 text-sm">
             <li><Link to="/track" className="hover:text-brand-500">Track a Parcel</Link></li>
-            <li><a href="/#contact" className="hover:text-brand-500">Contact</a></li>
+            <li><Link to="/contact" className="hover:text-brand-500">Contact</Link></li>
             <li><a href={`mailto:${company.email}`} className="hover:text-brand-500">{company.email}</a></li>
           </ul>
         </div>

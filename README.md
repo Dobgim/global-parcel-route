@@ -43,6 +43,24 @@ npm run preview  # preview the production build
 3. Framework preset: **Vite**. Build command `npm run build`, output directory `dist`.
 4. `vercel.json` is included so client-side routes like `/track` work on refresh.
 
+## Pages
+
+- `/` — Home (hero, services preview, why-us, coverage, latest news, CTA)
+- `/services` — all services
+- `/about` — company story, values, stats
+- `/news` and `/news/:slug` — news/blog listing and article pages
+- `/contact` — contact form and details
+- `/track` — shipment tracking (demo data)
+
+Each menu item opens its own page (client-side routing), not a scroll section.
+
+## Image credits
+
+Photos are royalty-free stock from [Pexels](https://www.pexels.com) (Pexels License —
+free for commercial use, no attribution required). They live in `public/images/`.
+Swap any of them for your own photography at any time — just keep the same file names,
+or update the paths in `src/data/services.ts`, `src/data/news.ts` and the page files.
+
 ## License
 
 © Global Parcel Route. All rights reserved.

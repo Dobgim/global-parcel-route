@@ -3,7 +3,8 @@ import Stats from "../components/Stats";
 import Services from "../components/Services";
 import WhyUs from "../components/WhyUs";
 import Coverage from "../components/Coverage";
-import Contact from "../components/Contact";
+import NewsPreview from "../components/NewsPreview";
+import CTABand from "../components/CTABand";
 
 export default function Home() {
   return (
@@ -13,7 +14,8 @@ export default function Home() {
       <Services />
       <WhyUs />
       <Coverage />
-      <Contact />
+      <NewsPreview />
+      <CTABand />
     </>
   );
 }
