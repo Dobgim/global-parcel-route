@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { services } from "../data/services";
 import { serviceIcons } from "./Icons";
+import Reveal from "./Reveal";
 
 interface ServicesProps {
   showAll?: boolean;
@@ -12,7 +13,7 @@ export default function Services({ showAll = false }: ServicesProps) {
   return (
     <section id="services" className="bg-white py-20">
       <div className="mx-auto max-w-6xl px-4">
-        <div className="mx-auto max-w-2xl text-center">
+        <Reveal className="mx-auto max-w-2xl text-center">
           <p className="text-sm font-semibold uppercase tracking-wide text-brand-600">What we do</p>
           <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-navy-800 sm:text-4xl">
             Logistics services built around you
@@ -21,14 +22,16 @@ export default function Services({ showAll = false }: ServicesProps) {
             From urgent documents to full freight, we offer flexible shipping options designed to
             keep your goods moving reliably across the globe.
           </p>
-        </div>
+        </Reveal>
 
         <div className="mt-14 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
-          {list.map((service) => {
+          {list.map((service, idx) => {
             const Icon = serviceIcons[service.icon];
             return (
-              <article
+              <Reveal
+                as="article"
                 key={service.title}
+                delay={(idx % 3) * 110}
                 className="group overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
               >
                 <div className="relative h-44 overflow-hidden">
@@ -47,7 +50,7 @@ export default function Services({ showAll = false }: ServicesProps) {
                   <h3 className="text-lg font-bold text-navy-800">{service.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-slate-600">{service.description}</p>
                 </div>
-              </article>
+              </Reveal>
             );
           })}
         </div>

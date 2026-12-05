@@ -1,4 +1,5 @@
 import { CheckIcon } from "./Icons";
+import Reveal from "./Reveal";
 
 const points = [
   {
@@ -23,7 +24,7 @@ export default function WhyUs() {
   return (
     <section id="why" className="bg-slate-50 py-20">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 lg:grid-cols-2">
-        <div>
+        <Reveal>
           <p className="text-sm font-semibold uppercase tracking-wide text-brand-600">Why choose us</p>
           <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-navy-800 sm:text-4xl">
             A logistics partner you can rely on
@@ -46,9 +47,9 @@ export default function WhyUs() {
               </div>
             ))}
           </div>
-        </div>
+        </Reveal>
 
-        <div className="relative">
+        <Reveal delay={150} className="relative">
           <div className="overflow-hidden rounded-2xl bg-navy-800 p-8 text-white shadow-xl">
             <h3 className="text-xl font-bold">How shipping works</h3>
             <ol className="mt-6 space-y-6">
@@ -70,7 +71,7 @@ export default function WhyUs() {
               ))}
             </ol>
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

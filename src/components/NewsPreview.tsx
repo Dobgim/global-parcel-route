@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { articles } from "../data/news";
 import ArticleCard from "./ArticleCard";
+import Reveal from "./Reveal";
 
 export default function NewsPreview() {
   const latest = articles.slice(0, 3);
@@ -24,8 +25,10 @@ export default function NewsPreview() {
         </div>
 
         <div className="mt-10 grid gap-7 md:grid-cols-3">
-          {latest.map((a) => (
-            <ArticleCard key={a.slug} article={a} />
+          {latest.map((a, i) => (
+            <Reveal key={a.slug} delay={i * 110}>
+              <ArticleCard article={a} />
+            </Reveal>
           ))}
         </div>
       </div>
