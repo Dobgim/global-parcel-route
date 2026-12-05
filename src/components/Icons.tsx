@@ -76,6 +76,37 @@ export function SearchIcon({ className = base }: IconProps) {
   );
 }
 
+export function ShipIcon({ className = base }: IconProps) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M2 20a6 6 0 0 0 3-1 6 6 0 0 0 7 0 6 6 0 0 0 7 0 6 6 0 0 0 3 1" />
+      <path d="M4 18 2 12h20l-2 6" />
+      <path d="M12 2v3M8 7V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M12 7v5" />
+    </svg>
+  );
+}
+
+export function TrainIcon({ className = base }: IconProps) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="5" y="3" width="14" height="13" rx="2" />
+      <path d="M5 10h14M9 3v7M15 3v7" />
+      <circle cx="9" cy="13" r="1" /><circle cx="15" cy="13" r="1" />
+      <path d="M7 19l-2 2M17 19l2 2M8.5 19h7" />
+    </svg>
+  );
+}
+
+export function ClipboardIcon({ className = base }: IconProps) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="4" y="4" width="16" height="18" rx="2" />
+      <path d="M9 2h6a1 1 0 0 1 1 1v2H8V3a1 1 0 0 1 1-1z" />
+      <path d="M8 11h8M8 15h6M8 19h4" />
+    </svg>
+  );
+}
+
 export const serviceIcons = {
   parcel: ParcelIcon,
   plane: PlaneIcon,
@@ -83,4 +114,7 @@ export const serviceIcons = {
   warehouse: WarehouseIcon,
   globe: GlobeIcon,
   shield: ShieldIcon,
+  ship: ShipIcon,
+  train: TrainIcon,
+  clipboard: ClipboardIcon,
 } as const;

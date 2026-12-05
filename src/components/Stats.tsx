@@ -1,5 +1,6 @@
 import { stats } from "../data/company";
 import Reveal from "./Reveal";
+import CountUp from "./CountUp";
 
 export default function Stats() {
   return (
@@ -12,7 +13,9 @@ export default function Stats() {
               delay={i * 110}
               className="bg-white px-6 py-8 text-center"
             >
-              <p className="text-3xl font-extrabold text-navy-800">{s.value}</p>
+              <p className="text-3xl font-extrabold text-navy-800">
+                <CountUp value={s.value} />
+              </p>
               <p className="mt-1 text-sm text-slate-500">{s.label}</p>
             </Reveal>
           ))}

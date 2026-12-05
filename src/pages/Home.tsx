@@ -1,5 +1,6 @@
 import Hero from "../components/Hero";
 import Stats from "../components/Stats";
+import AboutIntro from "../components/AboutIntro";
 import Services from "../components/Services";
 import Industries from "../components/Industries";
 import WhyUs from "../components/WhyUs";
@@ -14,6 +15,7 @@ export default function Home() {
     <>
       <Hero />
       <Stats />
+      <AboutIntro />
       <Services />
       <Industries />
       <WhyUs />

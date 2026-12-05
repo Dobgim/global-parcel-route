@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import Logo from "./Logo";
+import { company } from "../data/company";
 
 const links = [
   { label: "Home", to: "/" },
@@ -32,6 +33,29 @@ export default function Navbar() {
         scrolled ? "bg-white/95 shadow-sm backdrop-blur" : "bg-white/70 backdrop-blur"
       }`}
     >
+      {/* Top contact bar — collapses once you scroll */}
+      <div
+        className={`overflow-hidden bg-navy-800 text-white transition-all duration-300 ${
+          scrolled ? "max-h-0" : "max-h-12"
+        }`}
+      >
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2 text-xs">
+          <div className="flex items-center gap-5">
+            <a href={`mailto:${company.email}`} className="inline-flex items-center gap-1.5 hover:text-brand-500">
+              <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
+              <span className="hidden sm:inline">{company.email}</span>
+            </a>
+            <a href={`tel:${company.phone.replace(/[^\d+]/g, "")}`} className="inline-flex items-center gap-1.5 hover:text-brand-500">
+              <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.5-1.1a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2Z" /></svg>
+              {company.phone}
+            </a>
+          </div>
+          <div className="hidden items-center gap-3 sm:flex">
+            <span className="text-slate-300">{company.hours}</span>
+          </div>
+        </div>
+      </div>
+
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
         <Link to="/" aria-label="Global Parcel Route home">
           <Logo />

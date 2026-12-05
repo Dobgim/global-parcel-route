@@ -6,6 +6,34 @@ export default function Footer() {
   const year = new Date().getFullYear();
   return (
     <footer className="bg-navy-900 text-slate-300">
+      {/* Newsletter band */}
+      <div className="border-b border-white/10">
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 px-4 py-8 md:flex-row">
+          <div>
+            <h3 className="text-lg font-bold text-white">Stay in the loop</h3>
+            <p className="text-sm text-slate-400">Shipping tips and company updates, straight to your inbox.</p>
+          </div>
+          <form
+            onSubmit={(e) => e.preventDefault()}
+            className="flex w-full max-w-md gap-2"
+          >
+            <input
+              type="email"
+              required
+              placeholder="Your email address"
+              aria-label="Email address"
+              className="w-full rounded-full border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white outline-none placeholder:text-slate-400 focus:border-brand-500"
+            />
+            <button
+              type="submit"
+              className="shrink-0 rounded-full bg-brand-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-600"
+            >
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </div>
+
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div className="sm:col-span-2 lg:col-span-1">
           <Logo variant="light" />
