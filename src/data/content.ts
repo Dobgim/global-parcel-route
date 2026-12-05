@@ -15,30 +15,30 @@ export interface Testimonial {
   quote: string;
   name: string;
   role: string;
-  initials: string;
+  image: string;
 }
 
 export const testimonials: Testimonial[] = [
   {
     quote:
-      "Our parcels always arrive on time and the tracking keeps our customers informed. A reliable partner for our online store.",
-    name: "Sample Customer",
-    role: "Online Retailer",
-    initials: "SC",
+      "What we value most is the consistency and transparency Global Parcel Route brings to our logistics. Their approach fits perfectly with our fast-moving e-commerce operations.",
+    name: "Laura Julian",
+    role: "Operations Lead, Online Retail",
+    image: "/images/person-1.jpg",
   },
   {
     quote:
-      "Shipping internationally used to be stressful. Now the documentation is handled and we always know where our freight is.",
-    name: "Sample Customer",
+      "Shipping internationally used to be stressful. Now the documentation is handled and we always know the status of our freight at every checkpoint.",
+    name: "Daniel Fischer",
     role: "Export Manager",
-    initials: "SC",
+    image: "/images/person-2.jpg",
   },
   {
     quote:
-      "Fast pickups, careful handling and friendly support. Exactly what we needed to scale our distribution.",
-    name: "Sample Customer",
-    role: "Operations Lead",
-    initials: "SC",
+      "Fast pickups, careful handling and friendly support. Exactly what we needed to scale our distribution with confidence.",
+    name: "Thomas Reed",
+    role: "Supply Chain Manager",
+    image: "/images/person-3.jpg",
   },
 ];
 

@@ -1,11 +1,15 @@
 import Hero from "../components/Hero";
-import Stats from "../components/Stats";
+import StatCarousel from "../components/StatCarousel";
+import FeatureCards from "../components/FeatureCards";
 import AboutIntro from "../components/AboutIntro";
+import SustainableLogistics from "../components/SustainableLogistics";
 import Services from "../components/Services";
 import Industries from "../components/Industries";
-import WhyUs from "../components/WhyUs";
+import ServicesForBusiness from "../components/ServicesForBusiness";
+import ValueProps from "../components/ValueProps";
 import Coverage from "../components/Coverage";
 import Testimonials from "../components/Testimonials";
+import QuoteForm from "../components/QuoteForm";
 import NewsPreview from "../components/NewsPreview";
 import FAQ from "../components/FAQ";
 import CTABand from "../components/CTABand";
@@ -14,13 +18,17 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <Stats />
+      <StatCarousel />
+      <FeatureCards />
       <AboutIntro />
+      <SustainableLogistics />
       <Services />
       <Industries />
-      <WhyUs />
+      <ServicesForBusiness />
+      <ValueProps />
       <Coverage />
       <Testimonials />
+      <QuoteForm />
       <NewsPreview />
       <FAQ />
       <CTABand />

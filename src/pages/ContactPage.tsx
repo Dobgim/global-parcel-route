@@ -1,5 +1,6 @@
 import PageHeader from "../components/PageHeader";
 import Contact from "../components/Contact";
+import QuoteForm from "../components/QuoteForm";
 
 export default function ContactPage() {
   return (
@@ -11,6 +12,7 @@ export default function ContactPage() {
         image="/images/van-delivery-team.jpg"
       />
       <Contact />
+      <QuoteForm />
     </>
   );
 }

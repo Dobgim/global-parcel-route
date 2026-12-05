@@ -1,6 +1,8 @@
 import PageHeader from "../components/PageHeader";
 import Services from "../components/Services";
-import WhyUs from "../components/WhyUs";
+import ServicesForBusiness from "../components/ServicesForBusiness";
+import ValueProps from "../components/ValueProps";
+import FAQ from "../components/FAQ";
 import CTABand from "../components/CTABand";
 
 export default function ServicesPage() {
@@ -13,7 +15,9 @@ export default function ServicesPage() {
         image="/images/containers-yard.jpg"
       />
       <Services showAll />
-      <WhyUs />
+      <ServicesForBusiness />
+      <ValueProps />
+      <FAQ />
       <CTABand />
     </>
   );

@@ -1,5 +1,7 @@
 import PageHeader from "../components/PageHeader";
 import Stats from "../components/Stats";
+import FeatureCards from "../components/FeatureCards";
+import Testimonials from "../components/Testimonials";
 import CTABand from "../components/CTABand";
 import { company } from "../data/company";
 import { CheckIcon } from "../components/Icons";
@@ -76,6 +78,8 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <FeatureCards />
+      <Testimonials />
       <CTABand />
     </>
   );
