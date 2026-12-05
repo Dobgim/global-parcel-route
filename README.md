@@ -25,14 +25,36 @@ npm run build    # output in dist/
 npm run preview  # preview the production build
 ```
 
+## Running the full app (frontend + backend)
+
+The tracking page and admin dashboard need the Node backend running.
+
+```bash
+# Terminal 1 — backend API (http://localhost:4360)
+cd server && npm install && npm start
+
+# Terminal 2 — frontend (http://localhost:5360)
+npm install && npm run dev
+```
+
+Then:
+
+- **Admin:** open `http://localhost:5360/admin/login` and sign in with the credentials
+  the backend printed on first run (default `admin` / `gpr-admin-2026!` — change these).
+- Create a shipment in the dashboard; it generates a tracking number.
+- **Public tracking:** enter that number on the Track page to see the live status and history.
+
+See [`server/README.md`](server/README.md) for backend configuration and deployment.
+
 ## Make it yours — before going live
 
 1. **Business details** — edit `src/data/company.ts` (name, email, phone, address, hours, social links, stats).
 2. **Services** — edit `src/data/services.ts`.
 3. **Logo** — replace `public/logo.svg` with your own if you have a different mark.
-4. **Tracking** — the Track page currently returns **sample/demo data** only (see `src/data/trackingDemo.ts`).
-   It is clearly labelled as a demo in the UI. To make it real, connect the form in
-   `src/components/TrackForm.tsx` to your actual shipment system (a tracking API or your own database).
+4. **Tracking & admin** — the Track page is wired to the Node backend in [`server/`](server/).
+   Run the backend, sign in at `/admin/login`, create real shipments, and customers can
+   look them up by tracking number. See [`server/README.md`](server/README.md) for setup
+   and the default admin credentials.
 5. **Contact form** — `src/components/Contact.tsx` shows a confirmation but does not send yet.
    Wire it to an email service (e.g. Formspree) or your own backend.
 

@@ -8,6 +8,13 @@ export default defineConfig({
   server: {
     port: 5360,
     open: true,
+    // Forward API calls to the Node backend during local development.
+    proxy: {
+      "/api": {
+        target: "http://localhost:4360",
+        changeOrigin: true,
+      },
+    },
   },
   preview: {
     port: 5360,
